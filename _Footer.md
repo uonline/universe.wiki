@@ -1,1 +1,1 @@
-[[Эрия]] &middot; [[Летописи Эрии]] &middot; [[География]] &middot; [[Боги]] &middot; [[Расы]] &middot; [[Бестиарий]] &middot; [[Магия]] &middot;[[Религия]] &middot; [[Ideas]] &middot; [[Plan]]
+[[Эрия]] &middot; [[Летописи Эрии]] &middot; [[География]] &middot; [[Боги]] &middot; [[Расы]] &middot; [[Бестиарий]] &middot; [[Магия]] &middot; [[Религия]] &middot; [[Ideas]] &middot; [[Plan]]
